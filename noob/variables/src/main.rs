@@ -4,7 +4,18 @@ fn main() {
 
     let y = 15;
     println!("{}", (x+y)); // try adding x and y
+
+    let mut z = 10;
+    z = 11;
+    println!("{}", z); // z is now 11
 }
+
+/*
+Output till now:
+10
+25
+11
+*/
 
 /*
 Few Notes about mutability
