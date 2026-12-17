@@ -5,9 +5,13 @@ fn main() {
     let y = 15;
     println!("{}", (x+y)); // try adding x and y
 
-    let mut z = 10;
+    let mut z = 10; // mutable vars
     z = 11;
     println!("{}", z); // z is now 11
+
+    let a = "hello,";
+    let b = "rohan!";
+    println!("{}", format!("{} {}", a, b));
 }
 
 /*
