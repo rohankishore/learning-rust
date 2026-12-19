@@ -33,4 +33,8 @@ fn main() {
      //tuple
      let person : (&str, u32) = ("Rohan", 20);
      println!("{} is {} years old", person.0, person.1); //ik, so weird!
+
+     // arrays
+     let weights : [i32; 5] = [56, 55, 53, 57, 52];
+     println!("First weight is {}kg", weights[0]);
 }
