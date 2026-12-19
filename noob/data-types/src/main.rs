@@ -15,7 +15,8 @@ fn main() {
 
     let is_active: bool = true; // boolean
 
-    let ch: char = "A" // single char. >1 character = Error!
+    let grade: char = 'A'; // single char. >1 character = Error! USE SINGLE QUOTES
 
+    println!("a: {}, is_active: {}, grade: {}", a, is_active, grade);
 
 }
