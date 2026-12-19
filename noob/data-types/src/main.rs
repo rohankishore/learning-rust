@@ -11,5 +11,11 @@ fn main() {
         -27
      */
 
-    
+    let a : f64 = 545.51 // 64 bit floating point
+
+    let is_active: bool = true; // boolean
+
+    let ch: char = "A" // single char. >1 character = Error!
+
+
 }
