@@ -32,5 +32,5 @@ fn main() {
 
      //tuple
      let person = (&str, u32) = ("Rohan", 20);
-     println!("{}", person);
+     println!("{} is {} years old", person.0, person.1); //ik, so weird!
 }
