@@ -1,4 +1,7 @@
 fn main() {
+
+    // Scalar Data Types
+
     let x : u32 = 25; // unsigned. cant be negative
     let y : i32 = -27; //signed. this is the default for nums in Rust.
 
@@ -19,4 +22,15 @@ fn main() {
 
     println!("a: {}, is_active: {}, grade: {}", a, is_active, grade);
 
+    /*
+    OUTPUT:
+    a: 545.51, is_active: true, grade: A
+     */
+
+
+     // Compount Data Types
+
+     //tuple
+     let person = (&str, u32) = ("Rohan", 20);
+     println!("{}", person);
 }
