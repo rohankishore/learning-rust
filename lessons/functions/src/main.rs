@@ -1,6 +1,6 @@
 fn main() {
     hello("Rohan"); // or hello(name: "Rohan")
-    add(30,39)
+    add(30,39) // 30 + 39 = 69 (nice)
 }
 
 fn hello(name: &str){
