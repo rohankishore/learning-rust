@@ -1,12 +1,24 @@
 fn main() {
     hello("Rohan"); // or hello(name: "Rohan")
-    add(30,39) // 30 + 39 = 69 (nice)
+    add(30,39); // 30 + 39 = 69 (nice)
+    is_even(32); // 32 is even
 }
 
 fn hello(name: &str){
-    print!("Hello {} \n", name);
+    println!("Hello {} \n", name);
 }
 
 fn add(a: i32, b: i32){
-    print!("{} + {} = {} \n", a, b, (a+b));
+    println!("{} + {} = {} \n", a, b, (a+b));
+}
+
+fn is_even(num : i32){
+
+    if num % 2 == 0 {
+        println!("{} is even", num);
+    }
+
+    else {
+        println!("{} is odd", num);
+    }
 }
