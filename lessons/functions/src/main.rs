@@ -1,7 +1,12 @@
 fn main() {
     hello("Rohan"); // or hello(name: "Rohan")
+    add(30,39)
 }
 
 fn hello(name: &str){
-    print!("Hello {}", name);
+    print!("Hello {} \n", name);
+}
+
+fn add(a: i32, b: i32){
+    print!("{} + {} = {} \n", a, b, (a+b));
 }
