@@ -1,3 +1,9 @@
 fn main() {
-    println!("Hello, world!");
+    hello("Rohan"); // or hello(name: "Rohan")
 }
+
+fn hello(name: &str){
+    print!("Hello {}", name);
+}
+
+
