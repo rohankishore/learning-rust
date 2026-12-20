@@ -5,4 +5,3 @@ fn main() {
 fn hello(name: &str){
     print!("Hello {}", name);
 }
-
