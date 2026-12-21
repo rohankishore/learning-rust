@@ -15,4 +15,12 @@ fn main() {
 
 
     // while loop
+
+    let mut n:i32 = 10;
+
+    while n != 0 {
+        println!("{}", n);
+        n = n -1; 
+        // prints from 10 to 1
+    }
 }
