@@ -23,4 +23,10 @@ fn main() {
         n -= 1; 
         // prints from 10 to 1
     }
+
+    // ranges 
+
+    for n in 1..3{
+        println!("{}", n);
+    };
 }
